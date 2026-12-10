@@ -1,11 +1,7 @@
-REPOSITORY DESCRIPTION (paste into the "About" box, 350 characters max):
-Free construction planning and learning app for houses, factories, plant add-ons, warehouses and roads: costing, approval gate, stage-wise materials, FX booking, risks, plan making, Vastu notes, PRINCE2/PMP/Agile/Waterfall/Hybrid, A to Z, sample projects.
+ABOUT box (max 350 characters):
+Free construction A–Z learning hub: costing, approval gate, schedule and S-curve, earned value, calculators, risks, site log, Vastu, PRINCE2/PMP/Agile/Waterfall/Hybrid, case studies, sample projects, PPT and PDF guide. For houses, factories, warehouses and roads.
 
-TOPICS (paste into the "Topics" box):
-construction factory warehouse road-construction vastu project-management waterfall agile prince2 pmp hybrid cost-estimation risk-management education learning html javascript github-pages
+TOPICS:
+construction project-management waterfall agile prince2 pmp earned-value cost-estimation risk-management factory warehouse road-construction vastu education learning html javascript github-pages
 
-WEBSITE FIELD:
-https://<your-username>.github.io/<repository-name>/
-
-SOCIAL PREVIEW:
-Settings > General > Social preview > upload banner.png (included, 1280x640).
+SOCIAL PREVIEW: Settings > General > Social preview. GitHub wants 1280x640; construction_az_banner.jpg is 1600x600, so crop or resize it first.
