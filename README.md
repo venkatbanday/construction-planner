@@ -4,8 +4,6 @@
 
 **A free, single-file web app to learn, plan, cost and control construction projects: houses, factories, plant add-ons, warehouses, roads and infrastructure.**
 
-> Originally created for a Toastmasters Pathways Level 4 project. An independent tool, not an official Toastmasters product.
-
 ## Features (29 tabs)
 
 **Plan and approve**
@@ -61,13 +59,17 @@ Open `index.html` in a browser. Your inputs are saved in your own browser and ne
 
 ## About the builder
 
-**Venkateswararao Banday**: multi-sector programme and operations leader with the right to work in the UK and India, looking for roles in London.
+**Venkateswararao Banday**
 
-I build apps with AI and share them free to spread knowledge and useful information. If this helped you, and you know of any opportunity or can refer me, I would be very grateful.
+Multi-sector programme and operations leader with the right to work in the UK and India, looking for roles in London.
+
+I build apps with AI and share them free to spread knowledge and useful information.
 
 - [WhatsApp +91 9962507575](https://wa.me/919962507575)
 - [WhatsApp +44 7391 522993](https://wa.me/447391522993)
-- [LinkedIn](https://www.linkedin.com/in/venkateswararao-banday)
+- LinkedIn: https://www.linkedin.com/in/venkateswararao-banday
+- Portfolio: https://venkatbanday.github.io/venkateswararao-banday-portfolio/
+- GitHub: https://github.com/venkatbanday
 
 ## Licence
 
