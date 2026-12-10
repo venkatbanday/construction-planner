@@ -1,0 +1,11 @@
+REPOSITORY DESCRIPTION (paste into the "About" box, 350 characters max):
+Free construction planning and learning app for houses, factories, plant add-ons, warehouses and roads: costing, approval gate, stage-wise materials, FX booking, risks, plan making, Vastu notes, PRINCE2/PMP/Agile/Waterfall/Hybrid, A to Z, sample projects.
+
+TOPICS (paste into the "Topics" box):
+construction factory warehouse road-construction vastu project-management waterfall agile prince2 pmp hybrid cost-estimation risk-management education learning html javascript github-pages
+
+WEBSITE FIELD:
+https://<your-username>.github.io/<repository-name>/
+
+SOCIAL PREVIEW:
+Settings > General > Social preview > upload banner.png (included, 1280x640).
